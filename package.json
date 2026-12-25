@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "transit-connector-kit": "github:Orange-County-AI/transit-connector-kit#v0.2.0",
+    "transit-connector-kit": "github:execution-associates/transit-connector-kit#v0.2.0",
     "@cloudflare/workers-types": "^4.20260507.0",
     "typescript": "^5.9.3",
     "vitest": "^4.1.5"
